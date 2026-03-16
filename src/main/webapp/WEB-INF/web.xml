@@ -24,9 +24,19 @@
     <servlet-class>com.example.WhiteListServlet</servlet-class>
   </servlet>
 
+  <servlet>
+    <servlet-name>MCPServlet</servlet-name>
+    <servlet-class>com.example.MCPServlet</servlet-class>
+  </servlet>
+
   <servlet-mapping>
     <servlet-name>WhiteListServlet</servlet-name>
     <url-pattern>/whitelist</url-pattern>
+  </servlet-mapping>
+
+  <servlet-mapping>
+    <servlet-name>MCPServlet</servlet-name>
+    <url-pattern>/mcp</url-pattern>
   </servlet-mapping>
 
   <servlet-mapping>
